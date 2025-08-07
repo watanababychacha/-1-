@@ -1,0 +1,264 @@
+@charset "utf-8";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  /* max-width: 100%; */
+  height: auto;
+  /* display: block; */
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+header {
+  /* display: flex; */
+  position: relative;
+  border: dashed hotpink;
+}
+
+header .headerLogo {
+  width: 120px;
+  height: auto;
+  top: 30px;
+  right: 30px;
+
+  position: absolute;
+  border: dashed green;
+}
+header .mainVisual {
+  width: 100%;
+  border: dashed tomato;
+}
+
+.articles {
+  flex-direction: row;
+}
+
+.contents h2,
+p {
+  text-align: center;
+}
+.content1 {
+  margin-top: 60px;
+  border: dashed blue;
+  /* display: flex; */
+}
+.content1.p {
+  text-align: center;
+}
+.articles {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  /* position: relative; */
+}
+
+.archiveImage {
+  border: dashed lightcoral;
+  display: inline-block;
+  position: relative;
+  text-align: center;
+}
+
+.archiveImage:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.archiveText {
+  border: dashed lightgreen;
+  background-color: #333;
+  color: #fff;
+  padding: 16px 0;
+  margin: 0 auto;
+  opacity: 0.7;
+  position: absolute;
+  max-width: 290px;
+  top: 40%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.newImage {
+  border: dashed lightcoral;
+  display: inline-block;
+  position: relative;
+  text-align: center;
+}
+
+.newImage:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.newText {
+  border: dashed lightgreen;
+  background-color: #333;
+  color: #fff;
+  padding: 16px 0;
+  margin: 0 auto;
+  opacity: 0.7;
+  position: absolute;
+  max-width: 290px;
+  /* top: 40%; */
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.content2 {
+  text-align: center;
+  margin-top: 60px;
+  background-image: url(img/fashion.jpg);
+  height: 520px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.content2 h2 {
+  margin-bottom: 32px;
+}
+
+button {
+  /* border: dashed lightseagreen; */
+  background-color: #fff;
+  padding: 16px 48px;
+  margin-top: 48px;
+}
+
+button:hover {
+  cursor: pointer;
+  color: gray;
+}
+
+.content3 {
+  margin-top: 84px;
+  background-color: #F5F5F5;
+  border: dashed darkgreen;
+ 
+}
+
+.catalogSection  {
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border: dashed darkmagenta;
+ 
+
+}
+
+.catalogImg img{
+  width: 500px;
+  height: auto;
+  display: inline-block;
+}
+
+.catalogText {
+  width: 500px ;
+  height: 500px;
+  display: inline-block;
+  margin-top: 63px;
+}
+
+.catalogText p {
+  margin-top:30px;
+  text-align: justify;
+}
+
+.antiqueSection {
+  border: dashed hotpink;
+  background-color: #F5F5F5;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  
+
+}
+
+.antiqueText {
+  margin-top: 63px;
+  display: inline-block;
+  width: 500px;
+  height: 500px;
+  border: dashed greenyellow;
+  text-align: center;
+}
+.antiqueText p {
+  text-align: justify;
+  margin-top: 30px;
+}
+
+.antiqueImg {
+  border: dashed gold;
+}
+.antiqueImg img {
+  width: 500px;
+}
+
+footer {
+  background-color: #333333;
+  
+}
+
+
+.footerContainer {
+  /* padding: 100px; */
+  margin: 0 auto;
+  display: flex;
+  max-width: 1042px;
+  color: #fff;
+  align-items: center;
+  gap: 100px;
+  /* text-align: center; */
+  border: dashed ;
+  /* justify-content: space-between; */
+}
+
+.footerLogo {
+/* align-items: center; */
+}
+.footerLogo img {
+  border: dashed red;
+  
+  
+}
+.footer1 {
+  border: dashed pink;
+  
+  
+}
+.footer2 {
+  /* width: 344px; */
+  border: dashed lightblue;
+
+}
+
+
